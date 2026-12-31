@@ -4,7 +4,7 @@ Tags: blocks, block editor, css, design, shadows
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -71,6 +71,10 @@ The classes stay in your post content but stop matching any stylesheet, so
 blocks render as they would without Ambient. Nothing is rewritten.
 
 == Changelog ==
+
+= 0.2.1 =
+* Updated development dependencies to fix known vulnerabilities. The shipped
+  plugin code is unchanged.
 
 = 0.2.0 =
 * Blocks can take their light from the visitor's pointer, per block, in either
